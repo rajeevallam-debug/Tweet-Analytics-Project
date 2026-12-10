@@ -1,0 +1,22 @@
+# Excel temporary / lock files
+~$*.xlsx
+~$*.xlsm
+~$*.xlsb
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets (API keys)
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
